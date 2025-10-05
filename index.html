@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Online Quiz Application</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="container" id="login-container">
+  <h2>Login to Start Quiz</h2>
+  <label for="username">User Name</label>
+  <input type="text" id="username" placeholder="Enter your username" required />
+  <label for="password">Password</label>
+  <input type="password" id="password" placeholder="Enter your password" required />
+  <label for="category">Select Category</label>
+  <select id="category" required>
+    <option value="" disabled selected>Select category</option>
+    <option value="science">Science</option>
+    <option value="history">History</option>
+    <option value="sports">Sports</option>
+  </select>
+  <button onclick="startQuiz()">Start Quiz</button>
+</div>
+
+<div class="container" id="quiz-container" style="display:none;">
+  <h2>Quiz - <span id="quiz-category"></span></h2>
+  <div id="question-container"></div>
+  <button id="next-btn" onclick="nextQuestion()" style="display:none;">Next</button>
+</div>
+
+<div class="container" id="result-container" style="display:none;">
+  <h2>Quiz Result</h2>
+  <div id="score"></div>
+  <div id="answer-review"></div>
+  <button onclick="restartQuiz()">Restart Quiz</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
